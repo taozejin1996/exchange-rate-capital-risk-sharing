@@ -1,0 +1,265 @@
+{
+  "parameters": {
+    "a": 1500.0,
+    "b": 50.0,
+    "k": 15.0,
+    "I": 40.0,
+    "c": 6.0,
+    "mu": 1.5,
+    "r": 0.05,
+    "s": 0.19,
+    "dist": "lognormal"
+  },
+  "B_ref": 5193.523669257331,
+  "risk_penalty_calibration": {
+    "0.05": 0.16796381908951544,
+    "0.1": 0.3359276381790309,
+    "0.2": 0.6718552763580617
+  },
+  "representative_table": [
+    {
+      "capital_ratio": 0.25,
+      "optimal_phi": 0.2947263630203411,
+      "w": 12.906603118408636,
+      "theta": 0.6264526545619615,
+      "p": 24.916567094342085,
+      "q": 263.5684351013251,
+      "supplier_expected_profit": 1716.351645619274,
+      "supplier_profit_sd": 6.0673835530820055,
+      "supplier_utility": 1703.9850933767996,
+      "global_score_difference": -3.4513050195528194e-09
+    },
+    {
+      "capital_ratio": 0.75,
+      "optimal_phi": 0.680630971354265,
+      "w": 12.806277053596656,
+      "theta": 0.5960840592875281,
+      "p": 24.993996141585395,
+      "q": 259.2414538100432,
+      "supplier_expected_profit": 1739.6162300611547,
+      "supplier_profit_sd": 7.004948904245139,
+      "supplier_utility": 1723.132492930954,
+      "global_score_difference": -2.0691004465334117e-11
+    },
+    {
+      "capital_ratio": 1.25,
+      "optimal_phi": 0.010552004401410433,
+      "w": 13.167239529289693,
+      "theta": 0.6225982358852339,
+      "p": 24.969502237881283,
+      "q": 260.86386164421424,
+      "supplier_expected_profit": 1852.8387220508566,
+      "supplier_profit_sd": 5.418778567289113,
+      "supplier_utility": 1842.9748246724669,
+      "global_score_difference": -1.3885710359318182e-09
+    },
+    {
+      "capital_ratio": 2.0,
+      "optimal_phi": 9.801981774477487e-17,
+      "w": 13.066325687205376,
+      "theta": 0.6624343854129611,
+      "p": 24.89910942321598,
+      "q": 264.9810446203956,
+      "supplier_expected_profit": 1854.88890728176,
+      "supplier_profit_sd": 0.0971498045346106,
+      "supplier_utility": 1854.885736768318,
+      "global_score_difference": -3.3651303965598345e-11
+    },
+    {
+      "capital_ratio": "U0",
+      "optimal_phi": "inactive",
+      "w": 13.066246056782333,
+      "theta": 0.6624605678233438,
+      "p": 24.89905362776025,
+      "q": 264.9842271293375,
+      "supplier_expected_profit": 1854.889589905362,
+      "supplier_profit_sd": 0.0,
+      "supplier_utility": 1854.889589905362,
+      "global_score_difference": 0.0
+    }
+  ],
+  "robustness_summary": [
+    {
+      "experiment": "risk_aversion",
+      "parameter": "alpha",
+      "value": 0.05,
+      "peak_capital_ratio": 0.7,
+      "peak_phi": 0.39840580760466177,
+      "phi_at_lowest_capital": 8.673617379884034e-19,
+      "phi_at_highest_capital": 5.551115123125768e-17,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    },
+    {
+      "experiment": "risk_aversion",
+      "parameter": "alpha",
+      "value": 0.1,
+      "peak_capital_ratio": 0.7,
+      "peak_phi": 0.6831601348225782,
+      "phi_at_lowest_capital": 0.1724073942855429,
+      "phi_at_highest_capital": 9.801981774477487e-17,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    },
+    {
+      "experiment": "risk_aversion",
+      "parameter": "alpha",
+      "value": 0.2,
+      "peak_capital_ratio": 0.7,
+      "peak_phi": 0.8369931342981801,
+      "phi_at_lowest_capital": 0.5725013135865402,
+      "phi_at_highest_capital": 3.8717739462835085e-16,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    },
+    {
+      "experiment": "volatility",
+      "parameter": "log_sigma",
+      "value": 0.1,
+      "peak_capital_ratio": 0.8,
+      "peak_phi": 0.09440345149984107,
+      "phi_at_lowest_capital": 6.172605726407817e-15,
+      "phi_at_highest_capital": 0.0,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    },
+    {
+      "experiment": "volatility",
+      "parameter": "log_sigma",
+      "value": 0.19,
+      "peak_capital_ratio": 0.7,
+      "peak_phi": 0.6831601348225782,
+      "phi_at_lowest_capital": 0.1724073942855429,
+      "phi_at_highest_capital": 9.801981774477487e-17,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    },
+    {
+      "experiment": "volatility",
+      "parameter": "log_sigma",
+      "value": 0.3,
+      "peak_capital_ratio": 0.6,
+      "peak_phi": 0.8444972247413504,
+      "phi_at_lowest_capital": 0.6760091402577103,
+      "phi_at_highest_capital": 5.348309663820967e-17,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    },
+    {
+      "experiment": "interest_rate",
+      "parameter": "interest_rate",
+      "value": 0.03,
+      "peak_capital_ratio": 0.75,
+      "peak_phi": 0.4658586139346458,
+      "phi_at_lowest_capital": 1.7256332301709633e-31,
+      "phi_at_highest_capital": 0.0,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    },
+    {
+      "experiment": "interest_rate",
+      "parameter": "interest_rate",
+      "value": 0.05,
+      "peak_capital_ratio": 0.7,
+      "peak_phi": 0.6831601348225782,
+      "phi_at_lowest_capital": 0.1724073942855429,
+      "phi_at_highest_capital": 9.801981774477487e-17,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    },
+    {
+      "experiment": "interest_rate",
+      "parameter": "interest_rate",
+      "value": 0.08,
+      "peak_capital_ratio": 0.7,
+      "peak_phi": 0.8047259499089363,
+      "phi_at_lowest_capital": 0.5600695600588477,
+      "phi_at_highest_capital": 0.0,
+      "nondecreasing_before_peak": true,
+      "nonincreasing_after_peak": true,
+      "interior_peak": true
+    }
+  ],
+  "global_peak_checks": [
+    {
+      "experiment": "risk_aversion",
+      "parameter_value": 0.05,
+      "peak_capital_ratio": 0.7,
+      "optimal_phi": 0.39840580760466177,
+      "global_score_difference": -8.185452315956354e-11,
+      "passed": true
+    },
+    {
+      "experiment": "risk_aversion",
+      "parameter_value": 0.1,
+      "peak_capital_ratio": 0.7,
+      "optimal_phi": 0.6831601348225782,
+      "global_score_difference": -1.000444171950221e-11,
+      "passed": true
+    },
+    {
+      "experiment": "risk_aversion",
+      "parameter_value": 0.2,
+      "peak_capital_ratio": 0.7,
+      "optimal_phi": 0.8369931342981801,
+      "global_score_difference": -2.2282620193436742e-11,
+      "passed": true
+    },
+    {
+      "experiment": "volatility",
+      "parameter_value": 0.1,
+      "peak_capital_ratio": 0.8,
+      "optimal_phi": 0.09440345149984107,
+      "global_score_difference": -2.6125235308427364e-10,
+      "passed": true
+    },
+    {
+      "experiment": "volatility",
+      "parameter_value": 0.19,
+      "peak_capital_ratio": 0.7,
+      "optimal_phi": 0.6831601348225782,
+      "global_score_difference": -1.000444171950221e-11,
+      "passed": true
+    },
+    {
+      "experiment": "volatility",
+      "parameter_value": 0.3,
+      "peak_capital_ratio": 0.6,
+      "optimal_phi": 0.8444972247413504,
+      "global_score_difference": -8.844835974741727e-11,
+      "passed": true
+    },
+    {
+      "experiment": "interest_rate",
+      "parameter_value": 0.03,
+      "peak_capital_ratio": 0.75,
+      "optimal_phi": 0.4658586139346458,
+      "global_score_difference": -5.95719029661268e-11,
+      "passed": true
+    },
+    {
+      "experiment": "interest_rate",
+      "parameter_value": 0.05,
+      "peak_capital_ratio": 0.7,
+      "optimal_phi": 0.6831601348225782,
+      "global_score_difference": -1.000444171950221e-11,
+      "passed": true
+    },
+    {
+      "experiment": "interest_rate",
+      "parameter_value": 0.08,
+      "peak_capital_ratio": 0.7,
+      "optimal_phi": 0.8047259499089363,
+      "global_score_difference": -8.196820999728516e-10,
+      "passed": true
+    }
+  ]
+}
